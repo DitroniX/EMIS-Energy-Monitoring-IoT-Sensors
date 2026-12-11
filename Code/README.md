@@ -3,19 +3,36 @@
 
 Read the chosen example’s README, configuration and source header before building or flashing. Match its board or hardware revision, dependencies, upload port and serial settings to your setup.
 
-| Folder | Contents |
+### Metering and calibration
+
+| Example or folder | What it provides |
 | --- | --- |
-| [EMIS-1 Test Code Calibrate Current Sensor](EMIS-1_Test_Code_Calibrate_Current_Sensor/) | Arduino sketches. |
-| [EMIS-1 Test Code CT Clamp](EMIS-1_Test_Code_CT_Clamp/) | Arduino sketches. |
-| [EMIS-1 Test Code CT OLED](EMIS-1_Test_Code_CT_OLED/) | Arduino sketches. |
-| [EMIS-1 Test Code DCV IN Voltage](EMIS-1_Test_Code_DCV_IN_Voltage/) | Arduino sketches. |
-| [EMIS-1 Test Code NTC Temperature](EMIS-1_Test_Code_NTC_Temperature/) | Arduino sketches. |
-| [EMIS-1 Test Code OLED](EMIS-1_Test_Code_OLED/) | Arduino sketches. |
-| [EMIS-1 Test Code Relay](EMIS-1_Test_Code_Relay/) | Arduino sketches. |
-| [EMIS-1 Test Code RGB LED](EMIS-1_Test_Code_RGB_LED/) | Arduino sketches. |
-| [EMIS-1 Test Code VDC IN Voltage](EMIS-1_Test_Code_VDC_IN_Voltage/) | Arduino sketches. |
-| [EMIS-1 Test Code Wifi](EMIS-1_Test_Code_Wifi/) | Arduino sketches. |
-| [EMIS 1 Test Code I2C Scanner EEPROM](EMIS_1_Test_Code_I2C_Scanner_EEPROM/) | Arduino sketches. |
+| [EMIS-1 Test Code Calibrate Current Sensor](EMIS-1_Test_Code_Calibrate_Current_Sensor/) | Exercise metering calibration against a known reference. |
+| [EMIS-1 Test Code CT Clamp](EMIS-1_Test_Code_CT_Clamp/) | Read a current-transformer input and inspect the measured values. |
+| [EMIS-1 Test Code CT OLED](EMIS-1_Test_Code_CT_OLED/) | Read current-transformer measurements and exercise the OLED display. |
+| [EMIS-1 Test Code DCV IN Voltage](EMIS-1_Test_Code_DCV_IN_Voltage/) | Read and report the scaled DC voltage input. |
+| [EMIS-1 Test Code VDC IN Voltage](EMIS-1_Test_Code_VDC_IN_Voltage/) | Read and report the scaled DC voltage input. |
+
+### Inputs, outputs and I²C peripherals
+
+| Example or folder | What it provides |
+| --- | --- |
+| [EMIS-1 Test Code NTC Temperature](EMIS-1_Test_Code_NTC_Temperature/) | Read and calculate temperature from the NTC input. |
+| [EMIS-1 Test Code Relay](EMIS-1_Test_Code_Relay/) | Switch the named relay output. Disconnect external loads before running the test. |
+| [EMIS-1 Test Code RGB LED](EMIS-1_Test_Code_RGB_LED/) | Exercise the addressable RGB LED output. |
+| [EMIS 1 Test Code I2C Scanner EEPROM](EMIS_1_Test_Code_I2C_Scanner_EEPROM/) | Scan the I²C bus and check the EEPROM example for stored data operations. |
+
+### Communications
+
+| Example or folder | What it provides |
+| --- | --- |
+| [EMIS-1 Test Code Wifi](EMIS-1_Test_Code_Wifi/) | Scan for nearby Wi-Fi networks and report them to serial. |
+
+### Display and storage
+
+| Example or folder | What it provides |
+| --- | --- |
+| [EMIS-1 Test Code OLED](EMIS-1_Test_Code_OLED/) | Exercise the OLED display and verify the output shown. |
 <!-- /ditronix-code-index -->
 
 **EMIS ESP32 Energy Monitoring IoT Sensors**
