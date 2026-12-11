@@ -1,3 +1,23 @@
+<!-- ditronix-code-index -->
+## Example index
+
+Read the chosen example’s README, configuration and source header before building or flashing. Match its board or hardware revision, dependencies, upload port and serial settings to your setup.
+
+| Folder | Contents |
+| --- | --- |
+| [EMIS-1 Test Code Calibrate Current Sensor](EMIS-1_Test_Code_Calibrate_Current_Sensor/) | Arduino sketches. |
+| [EMIS-1 Test Code CT Clamp](EMIS-1_Test_Code_CT_Clamp/) | Arduino sketches. |
+| [EMIS-1 Test Code CT OLED](EMIS-1_Test_Code_CT_OLED/) | Arduino sketches. |
+| [EMIS-1 Test Code DCV IN Voltage](EMIS-1_Test_Code_DCV_IN_Voltage/) | Arduino sketches. |
+| [EMIS-1 Test Code NTC Temperature](EMIS-1_Test_Code_NTC_Temperature/) | Arduino sketches. |
+| [EMIS-1 Test Code OLED](EMIS-1_Test_Code_OLED/) | Arduino sketches. |
+| [EMIS-1 Test Code Relay](EMIS-1_Test_Code_Relay/) | Arduino sketches. |
+| [EMIS-1 Test Code RGB LED](EMIS-1_Test_Code_RGB_LED/) | Arduino sketches. |
+| [EMIS-1 Test Code VDC IN Voltage](EMIS-1_Test_Code_VDC_IN_Voltage/) | Arduino sketches. |
+| [EMIS-1 Test Code Wifi](EMIS-1_Test_Code_Wifi/) | Arduino sketches. |
+| [EMIS 1 Test Code I2C Scanner EEPROM](EMIS_1_Test_Code_I2C_Scanner_EEPROM/) | Arduino sketches. |
+<!-- /ditronix-code-index -->
+
 **EMIS ESP32 Energy Monitoring IoT Sensors**
 
 ------------
