@@ -3,7 +3,7 @@
 <!-- ditronix-code-index -->
 ## Example index
 
-Read the chosen example’s README, configuration and source header before building or flashing. Match its board or hardware revision, dependencies, upload port and serial settings to your setup.
+\r\n### Getting started\r\n\r\nOpen the selected example folder, review its README and configuration, then select the matching board, libraries, port and serial settings before uploading.\r\n\r\nRead the chosen example’s README, configuration and source header before building or flashing. Match its board or hardware revision, dependencies, upload port and serial settings to your setup.
 
 ### Metering and calibration
 
@@ -108,4 +108,22 @@ Code/
 
 This tree lists the firmware and example areas in this repository.
 <!-- /codex-code-tree -->
+
+
+## Firmware tree
+
+```text
+Code/
+├── EMIS_1_Test_Code_I2C_Scanner_EEPROM/
+├── EMIS-1_Test_Code_Calibrate_Current_Sensor/
+├── EMIS-1_Test_Code_CT_Clamp/
+├── EMIS-1_Test_Code_CT_OLED/
+├── EMIS-1_Test_Code_DCV_IN_Voltage/
+├── EMIS-1_Test_Code_NTC_Temperature/
+├── EMIS-1_Test_Code_OLED/
+├── EMIS-1_Test_Code_Relay/
+├── EMIS-1_Test_Code_RGB_LED/
+├── EMIS-1_Test_Code_VDC_IN_Voltage/
+├── EMIS-1_Test_Code_Wifi/
+```
 
