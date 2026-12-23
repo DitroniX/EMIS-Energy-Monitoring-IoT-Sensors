@@ -64,3 +64,14 @@ Dave Williams | G8PUO | DitroniX 1981-2024 | ditronix.net
 ---
 
 DitroniX · STEM technology for the community · EMIS Energy Monitoring Sensors
+
+<!-- ditronix-image-thumbnails -->
+## Image previews
+
+Select a thumbnail or filename to view the original image.
+
+| Preview | Preview | Preview |
+| --- | --- | --- |
+| [<img src="EMIS%20ESP32%20SDK%20v1%202210-104%20PCB%203D%20Bottom.png" alt="EMIS ESP32 SDK v1 2210-104 PCB 3D Bottom" width="180" loading="lazy">](EMIS%20ESP32%20SDK%20v1%202210-104%20PCB%203D%20Bottom.png)<br>[EMIS ESP32 SDK v1 2210-104 PCB 3D Bottom.png](EMIS%20ESP32%20SDK%20v1%202210-104%20PCB%203D%20Bottom.png) | [<img src="EMIS%20ESP32%20SDK%20v1%202210-104%20PCB%203D%20Top%20Angled.png" alt="EMIS ESP32 SDK v1 2210-104 PCB 3D Top Angled" width="180" loading="lazy">](EMIS%20ESP32%20SDK%20v1%202210-104%20PCB%203D%20Top%20Angled.png)<br>[EMIS ESP32 SDK v1 2210-104 PCB 3D Top Angled.png](EMIS%20ESP32%20SDK%20v1%202210-104%20PCB%203D%20Top%20Angled.png) | [<img src="EMIS%20ESP32%20SDK%20v1%202210-104%20PCB%203D%20Top.png" alt="EMIS ESP32 SDK v1 2210-104 PCB 3D Top" width="180" loading="lazy">](EMIS%20ESP32%20SDK%20v1%202210-104%20PCB%203D%20Top.png)<br>[EMIS ESP32 SDK v1 2210-104 PCB 3D Top.png](EMIS%20ESP32%20SDK%20v1%202210-104%20PCB%203D%20Top.png) |
+| [<img src="EMIS%20ESP32%20SDK%20v1%202210-104%20PCB%20Top%20Components.png" alt="EMIS ESP32 SDK v1 2210-104 PCB Top Components" width="180" loading="lazy">](EMIS%20ESP32%20SDK%20v1%202210-104%20PCB%20Top%20Components.png)<br>[EMIS ESP32 SDK v1 2210-104 PCB Top Components.png](EMIS%20ESP32%20SDK%20v1%202210-104%20PCB%20Top%20Components.png) |  |  |
+<!-- /ditronix-image-thumbnails -->

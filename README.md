@@ -1,12 +1,30 @@
-## EMIS (Energy Monitoring IoT Sensors) SDK
+# EMIS (Energy Monitoring IoT Sensors) SDK
 
-EMIS features include ESP32 GTIL RS232 RS485 MODBUS RELAY EEPROM OPTO CT Clamp Current Voltage
+<!-- ditronix-project-overview -->
+EMIS is a retained ESP32 evaluation project for energy-monitoring sensors and serial-connected control interfaces.
+<!-- /ditronix-project-overview -->
 
 <!-- ditronix-guide-links -->
 ## Find a guide
 
 [Project overview](https://docs.ditronix.net/projects/emis/) · [Code docs](https://docs.ditronix.net/code/EMIS-Energy-Monitoring-IoT-Sensors/) · [GitHub Wiki](https://github.com/DitroniX/EMIS-Energy-Monitoring-IoT-Sensors/wiki) · [Board updates (GitHub Wiki)](https://github.com/DitroniX/EMIS-Energy-Monitoring-IoT-Sensors/wiki/Updates) · [Discussions](https://github.com/DitroniX/EMIS-Energy-Monitoring-IoT-Sensors/discussions)
 <!-- /ditronix-guide-links -->
+
+<!-- ditronix-project-at-a-glance -->
+## Board at a glance
+
+| What it offers | Details |
+| --- | --- |
+| Status | Evaluation board; no longer supported. |
+| Controller | ESP32-based monitoring and test firmware. |
+| Interfaces | RS-232, RS-485 and MODBUS-related development. |
+| Inputs and outputs | Current/voltage sensing, relay and opto interfaces. |
+| Development | Bring-up and individual device-test examples. |
+<!-- /ditronix-project-at-a-glance -->
+
+EMIS features include ESP32 GTIL RS232 RS485 MODBUS RELAY EEPROM OPTO CT Clamp Current Voltage
+
+
 
 UPDATE: 20th April 2026.  This evaluation board is no longer supported.
 
