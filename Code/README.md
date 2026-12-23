@@ -12,7 +12,7 @@ Use this folder to explore the code and firmware for **EMIS Energy Monitoring Se
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Project overview](https://docs.ditronix.net/projects/emis/) · [GitHub Wiki](https://github.com/DitroniX/EMIS-Energy-Monitoring-IoT-Sensors/wiki) · [Discussions](https://github.com/DitroniX/EMIS-Energy-Monitoring-IoT-Sensors/discussions)
+[Project overview](https://docs.ditronix.net/projects/emis/) · [GitHub Wiki](https://github.com/DitroniX/EMIS-Energy-Monitoring-IoT-Sensors/wiki) · [Board updates (GitHub Wiki)](https://github.com/DitroniX/EMIS-Energy-Monitoring-IoT-Sensors/wiki/Updates) · [Discussions](https://github.com/DitroniX/EMIS-Energy-Monitoring-IoT-Sensors/discussions)
 <!-- /ditronix-guide-links -->
 
 ### Metering and calibration

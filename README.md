@@ -5,7 +5,7 @@ EMIS features include ESP32 GTIL RS232 RS485 MODBUS RELAY EEPROM OPTO CT Clamp C
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Project overview](https://docs.ditronix.net/projects/emis/) · [Code docs](https://docs.ditronix.net/code/EMIS-Energy-Monitoring-IoT-Sensors/) · [GitHub Wiki](https://github.com/DitroniX/EMIS-Energy-Monitoring-IoT-Sensors/wiki) · [Discussions](https://github.com/DitroniX/EMIS-Energy-Monitoring-IoT-Sensors/discussions)
+[Project overview](https://docs.ditronix.net/projects/emis/) · [Code docs](https://docs.ditronix.net/code/EMIS-Energy-Monitoring-IoT-Sensors/) · [GitHub Wiki](https://github.com/DitroniX/EMIS-Energy-Monitoring-IoT-Sensors/wiki) · [Board updates (GitHub Wiki)](https://github.com/DitroniX/EMIS-Energy-Monitoring-IoT-Sensors/wiki/Updates) · [Discussions](https://github.com/DitroniX/EMIS-Energy-Monitoring-IoT-Sensors/discussions)
 <!-- /ditronix-guide-links -->
 
 UPDATE: 20th April 2026.  This evaluation board is no longer supported.
